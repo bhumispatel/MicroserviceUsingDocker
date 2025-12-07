@@ -1,0 +1,6 @@
+@MicroserviceUsingDocker_HostAddress = http://localhost:5279
+
+GET {{MicroserviceUsingDocker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
